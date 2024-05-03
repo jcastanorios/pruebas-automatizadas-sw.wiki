@@ -2,25 +2,15 @@
 
 -----------
 #### Pros y contras herramientas Cypress y Kraken
-* [Historias de Usuario Iteración 1](Historias-de-usuario)
+* [Cypress](Cypress)
+* [Kraken](Kraken)
 -----------
-#### Flujo de trabajo
-* [Lanzamiento 1](Lanzamiento-Iteración-1)
------------
-#### Matriz DAKI
-* [Juan Castaño](DAKI-Juan-Castaño)
-* [Fabián Quintero](DAKI-Fabián-Quintero)
-* [Juan Sebastián Cervantes Restrepo](DAKI-Juan-Sebastián-Cervantes-Restrepo)
------------
+
 #### Stack de desarrollo
-* [Api REST](Back-end)
-* [Front](Front-end)
------------
-#### Documentación
-* [Documentacion Api](Documentacion-api)
------------
-#### Diseño prototipo
-* [Mockups](Mockup-web)
+*[Cypress package version: 13.8.1]
+*[Cypress binary version: 13.8.1]
+*[Electron version: 27.1.3]
+*[Bundled Node version: 18.17.1]
 -----------
 
 
