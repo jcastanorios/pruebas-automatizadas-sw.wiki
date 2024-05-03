@@ -1,6 +1,5 @@
-#### Modelo conceptual
-* [Enunciado del proyecto](Enunciado-del-proyecto)
-* [Modelo conceptual](Modelo-conceptual)
+#### Funcionalidades y escenarios seleccionados
+
 -----------
 #### Historias de usuario
 * [Historias de Usuario Iteración 1](Historias-de-usuario)
