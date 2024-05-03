@@ -1,4 +1,4 @@
-## Proyecto Producciones Cinematográficas- Grupo015
+## Proyecto Pruebas Automatizadas de Software- Grupo 09
 ### Integrantes
 
 |Nombre                            |Correo                      |
