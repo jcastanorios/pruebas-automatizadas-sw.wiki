@@ -1,7 +1,7 @@
 #### Funcionalidades y escenarios seleccionados
 
 -----------
-#### Historias de usuario
+#### Pros y contras herramientas Cypress y Kraken
 * [Historias de Usuario Iteración 1](Historias-de-usuario)
 -----------
 #### Flujo de trabajo
