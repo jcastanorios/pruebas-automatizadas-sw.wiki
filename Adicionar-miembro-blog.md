@@ -16,4 +16,6 @@
 ||||10. El sistema presenta un botón de color verda con el texto “Saved” que nos indica que el registro ha sido almacenado. 
 ||||11. Verificamos que el total de miembros se total miembros + 1. |  
 
+||||pruebas-automatizadas-sw/cypress/e2e/members.cy.js|
+
 
