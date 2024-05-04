@@ -12,7 +12,6 @@
 |||11.En el menú desplegable pulsar en la opción “Delete member”. 
 |||12.Se despliega una ventana modal para confirmar la eliminación con el nombre “Delete member account” una pequeña descripción del elemento a eliminar y dos botones “Cancel” y “Delete member”. 
 |||13.Pulsamos el botón “Delete memeber” Verificamos que se haya el iminado el miembro del blog, comparando el total inicial –1. Pulsamos en el menú miembros y verificamos que el elemento no se encuentre en la lista de miembros. |  
--- | -- | -- | --
 
 |Path al script de la prueba automatizada en cypress | 
 |---------|
