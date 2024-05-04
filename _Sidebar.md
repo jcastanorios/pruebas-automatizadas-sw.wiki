@@ -1,7 +1,7 @@
 #### Funcionalidades y escenarios seleccionados
 * [Adicionar miembro a un blog](adicionar-miembro-blog)
 * [Eliminar miembro de un blog](eliminar-miembro-blog)
-* [Crear página y su actualización en draft](pagina-draft-actualizacion)
+* [Crear página y su actualización en draft](Crear-pagina-draft-para-blog-y-verificar-su-actualización)
 -----------
 #### Pros y contras herramientas Cypress y Kraken
 * [Cypress](Cypress)
