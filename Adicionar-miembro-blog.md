@@ -15,6 +15,6 @@
 
 |Path al script de la prueba automatizada en cypress | 
 |---------|
-|pruebas-automatizadas-sw/cypress/e2e/members.cy.js|
+|/pruebas-automatizadas-sw/cypress/e2e/esc-eliminacion-miembros-blog-ghost.cy.js|
 
 
