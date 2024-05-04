@@ -1,4 +1,3 @@
-**Adicionar miembro a un blog**
 
 |# | Autor | Check|
 |--|-------|------|
