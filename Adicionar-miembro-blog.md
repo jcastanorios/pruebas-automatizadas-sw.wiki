@@ -1,6 +1,4 @@
-## Proyecto Producciones Cinematográficas- Grupo015
-### Integrantes
-
+###Adicionar miembro a un blog 
 
 |# | Autor | Escenario de Prueba | Check|
 |--|-------|---------------------|------|
