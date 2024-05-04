@@ -1,9 +1,16 @@
 #### Funcionalidades y escenarios seleccionados
+* [Creación y publicación de un Post](crear-publicar-post)
+* [Creación y publicación de un Post Campos Vacíos](crear-publicar-post-vacio)
+* [Editar un post y Actualizarlo](editar-post)
+* [Creación y publicación de una Página](crear-publicar-page)
+* [Creación y programación de una Página](crear-programa-page)
+* [Creación y publicación de un Post](crear-publicar-post)
 * [Adicionar miembro a un blog](adicionar-miembro-blog)
 * [Eliminar miembro de un blog](eliminar-miembro-blog)
 * [Crear página y su actualización en draft](Crear-pagina-draft-para-blog-y-verificar-su-actualización)
 * [Realizar login de la aplicación](Realizar-login-de-la-aplicación)
 * [Editar página para un blog](Editar-página-para-un-blog)
+ 
 -----------
 #### Pros y contras herramientas Cypress y Kraken
 * [Cypress](Cypress)
