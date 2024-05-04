@@ -2,8 +2,8 @@
 |--|-------|------|
 
 |11| Juan | 1.Ingresar a https://ghost-aaej.onrender.com/ghost/#/signin.|
-|||2. Ingresar en el formulario Email address y Password válidos y pulsar el botón Sign in.|
-|||3.Una vez el sistema valida las credenciales se nos presenta la página https://ghost-aaej.onrender.com/ghost/#/dashboard que ubica el dashboard de ghost.|
+|  |      |2. Ingresar en el formulario Email address y Password válidos y pulsar el botón Sign in.
+|||3.Una vez el sistema valida las credenciales se nos presenta la página https://ghost-aaej.onrender.com/ghost/#/dashboard que ubica el dashboard de ghost.
 |||4. Una vez ubicados en el dashboard se presenta el menú lateral izquierdo donde se encuentra la opción “Members” hacemos clic. 
 |||5.Validamos que luego de hacer clic nos encontremos en la página de “Members” de Ghost. 
 |||6.Validamos el total de miembros hasta el momento antes de adicionar el siguiente miembro al blog. 
