@@ -1,7 +1,7 @@
 
 |# | Autor | Check|
 |--|-------|------|
-|15. | Juan | REALIZAR LOGIN DE LA APLICACIÓN  Ingresar a https://ghost-aaej.onrender.com/ghost/#/signin. |
+|14. | Juan | REALIZAR LOGIN DE LA APLICACIÓN  Ingresar a https://ghost-aaej.onrender.com/ghost/#/signin. |
 |||1. Ingresar en el formulario Email address y pulsar el botón Sign in. 
 |||2. El sistema no permite ingresar y realiza un cambio en el label del botón pasando de “Sign in” a “Retry”. 
 |||3. Ingresar en el formulario el campo “Password” sin el “Email” y pulsar el botón “Sign in”. 
