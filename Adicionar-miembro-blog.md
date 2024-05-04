@@ -1,4 +1,4 @@
-**## # Adicionar miembro a un blog **
+**# Adicionar miembro a un blog **
 
 |# | Autor | Escenario de Prueba | Check|
 |--|-------|---------------------|------|
