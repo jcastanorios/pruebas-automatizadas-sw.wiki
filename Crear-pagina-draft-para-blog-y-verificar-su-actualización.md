@@ -1,7 +1,7 @@
 
 |# | Autor | Check|
 |--|-------|------|
-|14. | Juan | Ingresar a https://ghost-aaej.onrender.com/ghost/#/signin.|
+|13. | Juan | Ingresar a https://ghost-aaej.onrender.com/ghost/#/signin.|
 |||1. Ingresar en el formulario Email address y Password válidos y pulsar el botón Sign in. 
 |||2. Una vez el sistema valida las credenciales se nos presenta la página https://ghost-aaej.onrender.com/ghost/#/dashboard que ubica el dashboard de ghost. 
 |||3 Una vez ubicados en el dashboard se presenta el menú lateral izquierdo donde se encuentra la opción “Pages” hacemos clic. 
