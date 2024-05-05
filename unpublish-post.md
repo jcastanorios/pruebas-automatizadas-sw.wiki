@@ -16,7 +16,7 @@
 |14. | Ubicar  "Unpublish" y seleccionarlo. |
 |15. | Hacer click sobre el botón "Publish and revert to private draft." |
 |16. | Validar que muestra el label "Draft - Saved"|
-|17. | Ubicar en la lista de de drafts el título ingresado en el paso 7.
+|17. | Ubicar en la lista de de drafts el título ingresado en el paso 7. |
 
 
 
