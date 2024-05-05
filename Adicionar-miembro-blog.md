@@ -17,4 +17,7 @@
 |---------|
 |/pruebas-automatizadas-sw/cypress/e2e/esc-creacion-miembros-blog-ghost.cy.js|
 
+|Responsable | 
+|---------|
+|Juan Gonzalo Castaño Rios|
 
