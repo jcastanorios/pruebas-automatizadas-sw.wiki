@@ -16,4 +16,11 @@
 |Path al script de la prueba automatizada en Cypress | 
 |---------|
 |/pruebas-automatizadas-sw/cypress/e2e/page-ghost-cases.cy.js|
-| **Responsable**: Fabian M. Quintero C |
+
+|Path al script de la prueba automatizada en Kraken | 
+|---------|
+||
+
+|Responsable | 
+|---------|
+|Fabian M- Quintero C |
