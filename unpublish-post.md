@@ -6,11 +6,17 @@
 |4. | Verificar que se redirige correctamente al usuario al dashboard de Ghost ubicado en la URL [https://ghost-aaej.onrender.com/ghost/#/dashboard](https://ghost-aaej.onrender.com/ghost/#/dashboard). Este es el panel de control principal de Ghost, donde se gestionan los contenidos del blog.|
 |5. | En la barra de navegación lateral, ubicar “Post” |
 |6.| En Post ubicar y hacer click en “New post” |
-|6. | En new post, agregar título al post |
-|7. | En new post, agregar descripción al post.|
-|8. | En el tag, hacer click sobre el botón de confirmacin de Delete |
-|9. | En la barra de navegación lateral, ubicar “Post” y seleccionarlo |
-|10. | Ubicar el filtro "All tags" y validar que ya no existe el tag borrado |
+|7. | En new post, agregar título al post |
+|8. | En new post, agregar descripción al post.|
+|9. | Publicar el post|
+|10. | Continuar y revisión final del post|
+|11. | Publicar de una vez el post|
+|12. | Validar que se muestra el mensaje "Boom, It´s out there." que confirma que el post ha sido publicado. |
+|13. | Ubicar  "Back to editor" y seleccionarlo. |
+|14. | Ubicar  "Unpublish" y seleccionarlo. |
+|15. | Hacer click sobre el botón "Publish and revert to private draft." |
+|16. | Validar que muestra el label "Draft - Saved"|
+|17. | Ubicar en la lista de de drafts el título ingresado en el paso 7.
 
 
 
@@ -20,7 +26,7 @@
 
 |Path al script de la prueba automatizada en Kraken | 
 |---------|
-|/pruebas-automatizadas-sw/kraken/features/my_thirddc.feature|
+|/pruebas-automatizadas-sw/kraken/features/my_fourthdc.feature|
 
 |Responsable | 
 |---------|
