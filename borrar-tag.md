@@ -1,4 +1,4 @@
-|Paso | Escenario de Prueba: Editar y validar tag |
+|Paso | Escenario de Prueba: Borrar tag |
 |--|-------|
 |1.| Abrir el navegador e ingresar a la URL del panel de administración de Ghost: [https://ghost-aaej.onrender.com/ghost/#/signin](https://ghost-aaej.onrender.com/ghost/#/signin). Esta es la página de inicio de sesión de Ghost.|
 |2.| Ingresar las credenciales válidas en los campos de "Email address" y "Password". Estas credenciales deben ser previamente creadas y tener acceso al sistema.|
