@@ -16,4 +16,8 @@
 |---------|
 |/pruebas-automatizadas-sw/cypress/e2e/esc-editar-pagina-para-blog.cy.js|
 
+|Responsable | 
+|---------|
+|Juan Gonzalo Castaño Rios|
+
 
