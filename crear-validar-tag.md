@@ -25,7 +25,7 @@
 
 |Path al script de la prueba automatizada en Kraken | 
 |---------|
-||
+|/pruebas-automatizadas-sw/kraken/features/my_seconddc.features|
 
 |Responsable | 
 |---------|
