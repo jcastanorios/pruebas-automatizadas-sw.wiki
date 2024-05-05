@@ -12,4 +12,8 @@
 |---------|
 |/pruebas-automatizadas-sw/cypress/e2e/login-ghost.cy.js|
 
+|Responsable | 
+|---------|
+|Juan Gonzalo Castaño Rios|
+
 
