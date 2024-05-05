@@ -9,10 +9,10 @@
 |7. | Hacer clic en el botón "New Post" para comenzar a crear una nueva publicación. Esto abrirá un formulario para ingresar los detalles de la nueva publicación.|
 |8. | Utilizar la librería Faker para generar datos aleatorios: ingresar un título válido para el post, adjuntar una imagen relacionada y escribir una descripción detallada del post. Esto asegura que cada prueba tenga datos únicos y realistas.|
 |9. | Borrar el campo de título y descripción escritos en el paso anterior.
-|9. | Publicar el post haciendo clic en el botón "Publish". Esto enviará la publicación al blog y la hará visible para los lectores.|
-|10. | Continuar con la revisión final seleccionando la opción "Continue, final review". |
-|11. | Navegar a la pestaña "Published" en el dashboard para verificar que el post recientemente creado se encuentra publicado en la lista de posts.|
-|12. | Verificar que el post vacío recientemente creado se encuentra publicado en la lista de posts. Esto asegura que la publicación se haya realizado con éxito y sea visible para los lectores.|
+|10. | Publicar el post haciendo clic en el botón "Publish". Esto enviará la publicación al blog y la hará visible para los lectores.|
+|11. | Continuar con la revisión final seleccionando la opción "Continue, final review". |
+|12. | Navegar a la pestaña "Published" en el dashboard para verificar que el post recientemente creado se encuentra publicado en la lista de posts.|
+|13. | Verificar que el post vacío recientemente creado se encuentra publicado en la lista de posts. Esto asegura que la publicación se haya realizado con éxito y sea visible para los lectores.|
 
 |Path al script de la prueba automatizada en Cypress | 
 |---------|
