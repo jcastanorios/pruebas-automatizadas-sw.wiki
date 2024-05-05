@@ -15,4 +15,7 @@
 |---------|
 |/pruebas-automatizadas-sw/cypress/e2e/esc-creacion-pagina-draft.cy.js|
 
+|Responsable | 
+|---------|
+|Juan Gonzalo Castaño Rios|
 
