@@ -6,13 +6,13 @@
 |4. | Verificar que se redirige correctamente al usuario al dashboard de Ghost ubicado en la URL [https://ghost-aaej.onrender.com/ghost/#/dashboard](https://ghost-aaej.onrender.com/ghost/#/dashboard). Este es el panel de control principal de Ghost, donde se gestionan los contenidos del blog.|
 |5. | En la barra de navegación lateral, ubicar “Tag” y hacer click en “New tag” |
 |6. | En New tag, ingresar nombre del tag|
-|7. | En new tag,  ingresar la descripcion del tag.|
+|7. | En new tag,  ingresar la descripción del tag.|
 |8. | En new tag, hacer click en guardar |
 |9. | En la barra de navegación lateral, ubicar “Posts” y seleccionarlo (simbolo más)|
-|10. | En new post, agregar título |
-|11. | En new post, agregar descripción|
-|12. | En new post, ir a Settings y asignar el tag creado |
-|13. | Pulicar el post|
+|10. | En new posts, agregar título |
+|11. | En new posts, agregar descripción|
+|12. | En new posts, ir a Settings y asignar el tag creado |
+|13. | Publicar el post|
 |14. | Continuar y revisión final del post|
 |15. | Publicar de una vez el post|
 |16. | Ubicar  "Back to editor" y seleccionarlo|
