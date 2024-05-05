@@ -10,15 +10,14 @@
 |8. | En new pages, agregar descripción al page.|
 |9. | Ubicar link "Pages" y retornar a listado principal de pages|
 |10. | Validar en listado de pages que exista el page creado y seleccionarlo |
-|11. | Publicar el page|
-|12. | Validar que se muestra el mensaje "Boom, It´s out there." que confirma que el post ha sido publicado. |
-|13. | Ubicar  "Back to editor" y seleccionarlo. |
-|14. | Ubicar  "Unpublish" y seleccionarlo. |
-|15. | Hacer click sobre el botón "Publish and revert to private draft." |
-|16. | Validar que muestra el label "Draft - Saved"|
-|17. | Ubicar en la lista de de drafts el título ingresado en el paso 7. |
-
-
+|11. | Publicar page
+|12. | Continuar y revisión final del page|
+|13. | Publicar de una vez el page|
+|14. | Validar que se muestra el mensaje "Boom, It´s out there." que confirma que el page ha sido publicado. |
+|15. | Ubicar  "Back to editor" y seleccionarlo. |
+|16. | Ubicar  "Pages" y seleccionarlo. |
+|17. | En el filtro "All pages" seleccionar "Published pages" |
+|17. | Validar que exista el page publicado" |
 
 |Path al script de la prueba automatizada en Cypress | 
 |---------|
@@ -26,7 +25,7 @@
 
 |Path al script de la prueba automatizada en Kraken | 
 |---------|
-|/pruebas-automatizadas-sw/kraken/features/my_fourthdc.feature|
+|/pruebas-automatizadas-sw/kraken/features/  |
 
 |Responsable | 
 |---------|
