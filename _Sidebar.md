@@ -1,4 +1,5 @@
 #### Funcionalidades y escenarios seleccionados
+* [Listado](Listado-Escenarios)
 * [Creación y publicación de un Post](crear-publicar-post)
 * [Creación y publicación de un Post Campos Vacíos](crear-publicar-post-vacio)
 * [Editar un post y Actualizarlo](editar-post)
