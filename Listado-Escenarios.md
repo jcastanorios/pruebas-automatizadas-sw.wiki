@@ -17,7 +17,7 @@
 | 13  | [Crear página y su actualización en draft](Crear-pagina-draft-para-blog-y-verificar-su-actualización)
 | 14  | [Realizar login de la aplicación](Realizar-login-de-la-aplicación)
 | 15  | [Editar página para un blog](Editar-página-para-un-blog)
-| 16  | [Crear post y modificar datos de usuario](post-datos-usuario)
+| 16  | [Crear post y modificar datos de usuario](Crear-un-post,-modificar-staff-y-validar-cambios-en-post)
 | 17  | [Crear Page y modificar datos de usuario](page-datos-usuario)
 | 18  | [Crear Post y verificar que exista en Draft](post-draft)
 | 19  | [Crear Page y verificar que exista en Draft](page-draft)
