@@ -14,4 +14,3 @@
 |2  | El acceso a caracteristicas avanzadas solo están disponibles mendiante el pago de una tarifa. |
 | 3 | Cypress se basa en Javascript por tal razón una limitación en su uso es la necesidad de contar con habilidades en este lenguaje para sacar maximo provecho. |
 | 4 | Cypress esta diseñado especificamente para pruebas en aplicaciones web en navegadores, por lo que no es adecuado para pruebas en aplicaciones de escritorio o móviles|
-| 5 | |
