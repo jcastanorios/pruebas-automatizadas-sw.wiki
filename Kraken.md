@@ -14,5 +14,5 @@ Kraken
 | 2  | Inestabilidad, los casos de pruebas construidos y con pruebas satisfactorias fácilmente dejan de funcionar en una segunda o tercera corrida  |
 | 3  | No se encuentra suficiente documentación y soporte en la web, o por lo menos no tan facilmente como se consigue con cypress |
 | 4 | La complejidad inicial de la configuración puede requerir cierto conocimiento técnico |
-| 5 | Creería, que la curva de aprendizaje es mucho mas enpinada para aquellas personas que son nuevas con la herramienta |
+| 5 | Creería, que la curva de aprendizaje es mucho mas empinada para aquellas personas que son nuevas con la herramienta |
 | 6 | La ejecución de las pruebas es lenta y en ocasiones ejecutar varias pruebas de corrido resuta ser un poco desafiante |
