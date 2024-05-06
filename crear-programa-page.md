@@ -21,7 +21,9 @@
 
 |Path al script de la prueba automatizada en Kraken | 
 |---------|
-||
+|kraken/features/page_test.feature|
+| kraken/features/web/step_definitions/step.js |
+| kraken/features/web/support/pageCreatePublish.js |
 
 |Responsable | 
 |---------|
