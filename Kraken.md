@@ -3,10 +3,8 @@ Kraken
 |#   |Pros                      |
 |----|----------------------------|
 |1   |Lenguaje más sencillo, cuenta con una parte (front) que se pueden utilizar palabras comunes de negocio, lo que facilita su desarrollo.   |
-| 2  |  |
-| 3  |  |
-| 4 | |
-| 5 | |
+|2 |La capacidad para permitir la realización de pruebas tanto síncronas como asíncronas. Esta flexibilidad ofrece a los equipos de desarrollo una amplia gama de opciones para diseñar y ejecutar sus pruebas de acuerdo a sus necesidades específicas. |
+
 
 |#   |Contras                      |
 |----|----------------------------|
