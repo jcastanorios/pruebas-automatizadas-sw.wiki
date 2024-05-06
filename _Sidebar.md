@@ -19,8 +19,7 @@
 -----------
 
 #### Versiones APIs de automatización
-* [Cypress](CypressV)
-* [Kraken](KrakenV)
+* [Versiones Utilizadas](CypressV)
 -----------
 
 
