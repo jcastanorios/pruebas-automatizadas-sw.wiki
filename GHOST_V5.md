@@ -11,20 +11,21 @@
 | Publish Post 3    |    ![publishPostFinalReview 3](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/a8a4757b-41d8-4c49-ab48-cdc2d1edff5c) |
 | Publish Post 4    |  ![publishPostFinal 4](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/edc3139c-d4e1-471d-8d6c-f18ef504987e)|
 | Check Post Publication |  ![checkPostPublication](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/0959c4ed-2961-4dd9-9666-6bda23db5c01) |
-| Edit Post 1 |  |
-| Edit Post 2 |  |
-| Edit Post 3 |  |
-| Page Pages |   |
-| New Page |  |
-| Page Details | |
-| Publish Page 1 | |
-| Publish Page 2 | |
-| Publish Page 3 | |
-| Publish Page 4 | |
-| Check Publication Page | |
-| Schedule Publish Page 1 | |
-| Schedule Publish Page 2 | |
-| Schedule Publish Page 3 | |
-| Schedule Publish Page 4 | |
-| Schedule Publish Page 5 | |
-| Check Schedule Publish Page | | 
+| Edit Post 1 | ![editPost](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/8a0ddef2-c64f-4015-8219-9e6b2d638c90)|
+| Edit Post 2 |  ![editPostUpdate 2](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/50c5fd2b-e160-4ce3-9f06-ef6150ef638a) |
+| Edit Post 3 | ![editPostUpdate 2](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/50c5fd2b-e160-4ce3-9f06-ef6150ef638a)  |
+| Page Pages | ![pagePages](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/987dec5b-3673-401f-bed1-daf6ad8a16af) |
+| New Page | ![newPage](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/6f7a2126-8cfa-4738-91fd-302a2e80d162) |
+| Page Details | ![pageDetails](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/489c0c74-5200-4403-97b7-0f8823e14928)  |
+| Publish Page 1 | ![publishPage 1](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/8e9a28d0-001d-4516-a701-77324bb0c6ca) |
+| Publish Page 2 | ![publishPageRightNow 2](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/d3a2b876-c1c2-441c-ad2a-db79bf27b04b) |
+| Publish Page 3 |![publishPageFinalReview 3](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/1d55be8b-9131-4504-9761-fa232ed66b7a) |
+| Publish Page 4 | ![publishPageFinal 4](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/872d40c8-d107-483b-8aed-bb1d461dff76) |
+| Check Publication Page |   ![checkPagePublication](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/400daebe-58e9-4051-ab7f-89160339e1e3) |
+| Schedule Publish Page 1 |  ![schedulePublishPage 1](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/1e6982de-e1f0-4120-9bfc-78418bad3665) |
+| Schedule Publish Page 2 | ![schedulePublishPage 2](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/3ff85824-1ed7-45b4-8537-b1241665e84c) |
+| Schedule Publish Page 3 | ![schedulePublishPage 3](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/cdcc93c4-281d-43ae-8e00-faed80d7de47) |
+| Schedule Publish Page 4 | ![schedulePublishPage 4](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/157c0ce0-ca68-4b6d-b070-f6d8ecc8f9b8) |
+| Schedule Publish Page 5 | ![schedulePublishPage 5](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/d79bf017-a6be-461a-bf0f-956bef79d3f6) |
+| Check Schedule Publish Page | ![checkSchedulePublishPage](https://github.com/jcastanorios/pruebas-automatizadas-sw/assets/28721222/33949d5f-398e-4028-b7ab-f01a5eeef532) | 
+
