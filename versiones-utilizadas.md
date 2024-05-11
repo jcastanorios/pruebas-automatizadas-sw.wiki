@@ -1,6 +1,7 @@
 |Aplicación bajo pruebas |
 |-----------------------|
 |Ghost  5.14.1 |
+|Ghost  4 |
 
 |Versiones para la instalación |
 |------------------------------|
