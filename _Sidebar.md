@@ -12,6 +12,11 @@
 * [Realizar login de la aplicación](Realizar-login-de-la-aplicación)
 * [Editar página para un blog](Editar-página-para-un-blog) -->
  
+#### Pros y contras herramientas de Pruebas de Regresión Visual
+* [ResembleJS](BackstopJS)
+* [BackstopJS](BackstopJS)
+-----------
+
 -----------
 #### Pros y contras herramientas Cypress y Kraken
 * [Cypress](Cypress)
@@ -25,9 +30,6 @@
 #### Screenshots
 * [Screenshots](screenshots)
 -----------
-#### Pros y contras herramientas de Pruebas de Regresión Visual
-* [ResembleJS](BackstopJS)
-* [BackstopJS](BackstopJS)
------------
+
 
 
