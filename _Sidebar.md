@@ -25,5 +25,9 @@
 #### Screenshots
 * [Screenshots](screenshots)
 -----------
+#### Pros y contras herramientas de Pruebas de Regresión Visual
+* [ResembleJS](BackstopJS)
+* [BackstopJS](BackstopJS)
+-----------
 
 
