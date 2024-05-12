@@ -14,7 +14,7 @@
 
 -----------
 #### Pros y contras herramientas de Pruebas de Regresión Visual
-* [ResembleJS](BackstopJS)
+* [ResembleJS](ResembleJS)
 * [BackstopJS](BackstopJS)
 
 
