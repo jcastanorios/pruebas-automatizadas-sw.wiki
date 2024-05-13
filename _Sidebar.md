@@ -14,13 +14,13 @@
 
 -----------
 #### Pros y contras herramientas de Pruebas de Regresión Visual
+* [Video Semana 6](video-semana-6)
 * [ResembleJS](ResembleJS)
 * [BackstopJS](BackstopJS)
 
 
 -----------
 #### Pros y contras herramientas Cypress y Kraken
-* [Video Semana 6](video-semana-6)
 * [Cypress](Cypress)
 * [Kraken](Kraken)
 -----------
