@@ -9,7 +9,7 @@
 
 |#   |Contras                      |
 |----|----------------------------|
-| 1 | |
+| 1 | "Es una dependencia diseñada que puede fallar en ciertos entornos" tomado de (https://github.com/rsmbl/Resemble.js/blob/master/README.md) |
 | 2 | |
 | 3 | |
 | 4 | |
