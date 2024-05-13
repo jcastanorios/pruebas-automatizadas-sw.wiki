@@ -20,6 +20,7 @@
 
 -----------
 #### Pros y contras herramientas Cypress y Kraken
+* [Video Semana 6](video-semana-6)
 * [Cypress](Cypress)
 * [Kraken](Kraken)
 -----------
