@@ -7,10 +7,6 @@
 |Danna Coral                       |d.corall@uniandes.edu.co|
 |Wilder López                      |w.lopezm@uniandes.edu.co|
 
-## VIDEO SEMANA 6
-[https://uniandes-my.sharepoint.com/:v:/g/personal/f_quinteroc_uniandes_edu_co/EYCMoPbEO-JMnXvn7aiDjP8Bswsr2vPmlH_DW9n9OjfwZQ?e=eohgCB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://uniandes-my.sharepoint.com/:v:/g/personal/f_quinteroc_uniandes_edu_co/EYCMoPbEO-JMnXvn7aiDjP8Bswsr2vPmlH_DW9n9OjfwZQ?e=eohgCB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-
-
 
 ## Render GHOST
 |Versión|Render Ghost                            |
