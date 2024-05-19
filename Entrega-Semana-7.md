@@ -45,7 +45,7 @@ Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando
 | 39     |                                                |
 | 40     |                                                |
 | 91     |Crear un nuevo post, Modificar el nombre del usuario  con un nombre corto y verificar el cambio -Aleatorio|
-| 92     |Crear un nuevo post con titulo largo, Modificar el nombre del usuario y verificar el cambio - Aleatorio|
+| 92     |Crear un nuevo post, Modificar el nombre del usuario con nombre largo y verificar el cambio - Aleatorio|
 | 93     |Crear un nuevo post, Modificar el nombre del usuario con nombre largo y verificar el cambio -PSeduoaAletorio|
 | 94     |Crear un nuevo post, Modificar el nombre del usuario con un nombre largo y verificar el cambio -PSeduoAleatorio|
 | 95     |Crear un nuevo post, Modificar el nombre del usuario con nombre corto y verificar el cambio -Apiori|
