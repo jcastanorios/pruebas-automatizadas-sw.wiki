@@ -44,8 +44,9 @@ Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando
 | 38     |Crear un nuevo page con nombre largo, Verificar que este en la lista de borrador|
 | 39     |Crear un nuevo tag corto, Crear un nuevo page y asignarle el tag creado|
 | 40     |Crear un nuevo tag con numero, Crear un nuevo page y asignarle el tag creado|
-
-Los issues encontrados durante la ejecución de las pruebas se encuentran en la pestaña de issues dentro del repositorio. [Issues](https://github.com/jcastanorios/pruebas-automatizadas-sw/issues)
+--------
+## Issues:
+Los **issues** encontrados durante la ejecución de las pruebas se encuentran en la pestaña de issues dentro del repositorio. [Issues](https://github.com/jcastanorios/pruebas-automatizadas-sw/issues)
 
 -------
 ## Pool de datos Aleatorio:
