@@ -44,6 +44,10 @@ Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando
 | 38     |                                                |
 | 39     |                                                |
 | 40     |                                                |
+| 91     |Crear un nuevo post, Modificar el nombre del usuario  con un nombre corto y verificar el cambio -Aleatorio|
+| 92     |Crear un nuevo post con titulo largo, Modificar el nombre del usuario y verificar el cambio - Aleatorio|
+| 97     |Crear un nuevo page, Modificar el nombre del usuario con nombre corto y verificar el cambio -Aleatorio|
+| 97     |Crear un nuevo page, Modificar el nombre del usuario con nombre corto y verificar el cambio -Aleatorio|
 
 Los issues encontrados durante la ejecución de las pruebas se encuentran en la pestaña de issues dentro del repositorio. [Issues](https://github.com/jcastanorios/pruebas-automatizadas-sw/issues)
 
