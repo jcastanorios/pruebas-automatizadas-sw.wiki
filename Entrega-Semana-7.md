@@ -47,7 +47,15 @@ Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando
 | 91     |Crear un nuevo post, Modificar el nombre del usuario  con un nombre corto y verificar el cambio -Aleatorio|
 | 92     |Crear un nuevo post con titulo largo, Modificar el nombre del usuario y verificar el cambio - Aleatorio|
 | 97     |Crear un nuevo page, Modificar el nombre del usuario con nombre corto y verificar el cambio -Aleatorio|
-| 97     |Crear un nuevo page, Modificar el nombre del usuario con nombre corto y verificar el cambio -Aleatorio|
+| 98     |Crear un nuevo page, Modificar el nombre del usuario con nombre largo y verificar el cambio -Aleatorio|
+|103     |Crear un nuevo post con titulo corto, Verificar que este en la lista de borrador- Aleatorio|
+|104     |Crear un nuevo post con titulo largo, Verificar que este en la lista de borrador- Aleatorio|
+|109     |Crear un nuevo page con nombre corto, Verificar que este en la lista de borrador- Aleatorio|
+|110     |Crear un nuevo page con nombre largo, Verificar que este en la lista de borrador- Aleatorio|
+|110     |Crear un nuevo page con nombre largo, Verificar que este en la lista de borrador- Aleatorio|
+|115     |Crear un nuevo tag corto, Crear un nuevo page y asignarle el tag creado Aleatorio|
+|116     |Crear un nuevo tag con numero, Crear un nuevo page y asignarle el tag creado Aleatorio|
+
 
 Los issues encontrados durante la ejecución de las pruebas se encuentran en la pestaña de issues dentro del repositorio. [Issues](https://github.com/jcastanorios/pruebas-automatizadas-sw/issues)
 
