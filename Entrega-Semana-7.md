@@ -45,6 +45,8 @@ Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando
 | 39     |                                                |
 | 40     |                                                |
 
+Los issues encontrados durante la ejecución de las pruebas se encuentran en la pestaña de issues dentro del repositorio. [Issues](https://github.com/jcastanorios/pruebas-automatizadas-sw/issues)
+
 -------
 ## Pool de datos Aleatorio:
 
