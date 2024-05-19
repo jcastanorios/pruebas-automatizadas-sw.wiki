@@ -1,0 +1,87 @@
+## Entrega Semana 7
+-------
+Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando tres estrategias distintas de generación de datos: pool de datos aleatorio, pseudoaleatorio y apriori. A continuación se detallan los escenarios implementados en cada caso:
+
+| Número | Escenario                                    |
+|--------|----------------------------------------------|
+| 1      |Crear una página con título extenso, descripción y una imagen.|
+| 2      |Crear una página con título breve, descripción y una imagen.|
+| 3      |Crear una página con título el nombre de un archivo con una extensión, una descripción y una imagen.|
+| 4      |Crear una página con título una fecha, una descripción y una imagen.|
+| 5      |Crear una página con título con caracteres especiales y una descripción.|
+| 6      |Programar la publicación de una página con título numérico y una descripción. |
+| 7      |Programar la publicación de una página con título alfanumérico, descripción y una imagen. |
+| 8      |Programar la publicación de una página con título email y una descripción. |
+| 9      |Hacer login de la aplicación y en el campo de email escribir caracteres especiales. |
+| 10     |Hacer login de la aplicaicón y en el campo de password escribir caracteres especiales. |
+| 11     |                                                |
+| 12     |                                                |
+| 13     |                                                |
+| 14     |                                                |
+| 15     |                                                |
+| 16     |                                                |
+| 17     |                                                |
+| 18     |                                                |
+| 19     |                                                |
+| 20     |                                                |
+| 21     |Publicar un post con titulo extenso, descripción y una imagen. |
+| 22     |Publicar un post con título el nombre de un archivo.  |
+| 23     |Publicar un post con titulo breve, descripción y una imagen. |
+| 24     |Publicar un post con título una fecha, descripción y una imagen. |
+| 25     |Publicar un post con título caracteres especiales, descripción y una imagen. |
+| 26     |Publicar un post con título vacío y una descripción. |
+| 27     |Editar un post y actualizarlo con título númerico y una descripción. |
+| 28     |Editar un post y actualizarlo con título alfanúmerico y una descripción. |
+| 29     |Editar un post y actualizaron con título con un email y una descripción.|
+| 30     |Editar un post y actualizarlo con título con una url y una descripción. |
+| 31     |                                                |
+| 32     |                                                |
+| 33     |                                                |
+| 34     |                                                |
+| 35     |                                                |
+| 36     |                                                |
+| 37     |                                                |
+| 38     |                                                |
+| 39     |                                                |
+| 40     |                                                |
+
+-------
+## Pool de datos Aleatorio:
+
+Para ejecutar los 40 escenarios utilizando datos aleatorios, se empleó la librería "faker" para generar los datos necesarios en cada uno de los escenarios. Esta librería permitió la generación de una variedad de datos, incluyendo palabras, caracteres, correos electrónicos, URL, emojis, párrafos de texto, fechas, números, y caracteres alfanuméricos, entre otros. La generación de estos datos se realizó de forma automática, asegurando una amplia diversidad y cobertura en los conjuntos de datos utilizados para las pruebas.
+
+El desarrollo de cada una de las 40 pruebas se puede encontrar en el repositorio siguiendo la ruta: 
+
+| Ruta Pruebas Aleatorias | 
+| -------------------------- |
+| ./cypress/e2e/pruebasAleatorias |
+
+-------
+## Pool de datos Pseudo Aleatorio:
+
+Para ejecutar los 40 escenarios utilizando datos pseudoaleatorios, se empleó un proceso que implicaba la generación de esquemas en Mockaroo con diversos tipos de datos que serían utilizados en nuestras pruebas. Estos datos incluían alfanuméricos, caracteres especiales, correos electrónicos, fechas, nombres de archivos con extensiones, números, títulos cortos, títulos extensos, URLs y caracteres de diferentes tamaños, entre otros.
+
+Una vez definidos los esquemas, se procedió a generar las APIs correspondientes. Estas APIs fueron posteriormente implementadas en código, utilizando solicitudes a través de la función "fetch", la cual especificaba una URL que incluía un archivo JSON y una clave de API. Después de recibir la respuesta, se verificaba su éxito y, en caso afirmativo, se convertían los datos recibidos al formato JSON. Luego, se seleccionaba aleatoriamente un elemento de los datos obtenidos y se asignaba a la variable "datosEntrada". Este proceso se repitió para cada uno de los 40 escenarios, utilizando sus APIs correspondientes.
+
+El desarrollo de cada una de las 40 pruebas se puede encontrar en el repositorio siguiendo la ruta: 
+
+| Ruta Pruebas Pseudo Aleatorias | 
+| -------------------------- |
+| ./cypress/e2e/pruebasPseudoAleatorias |
+
+-------
+## Pool de datos Apriori:
+
+Para ejecutar los 40 escenarios utilizando el pool de datos apriori, se siguió el procedimiento detallado a continuación:
+
+En primer lugar, se generaron archivos .json en la herramienta mockaroo, cada uno conteniendo 1000 datos correspondientes a los tipos de datos necesarios para las pruebas. Estos datos incluían alfanuméricos, caracteres especiales, correos electrónicos, fechas, nombres de archivos con extensiones, números, títulos cortos, títulos extensos, URLs y caracteres de diferentes tamaños, entre otros.
+
+Una vez generados, estos archivos .json fueron importados a la carpeta "data" dentro del repositorio. Luego, cada uno de los escenarios leía el archivo .json correspondiente y seleccionaba un valor aleatorio entre todos los valores disponibles para ejecutar la prueba. Este enfoque garantizaba que los conjuntos de datos utilizados en las pruebas estuvieran predefinidos.
+
+El desarrollo de cada una de las 40 pruebas se puede encontrar en el repositorio siguiendo la ruta: 
+
+| Ruta Pruebas Apriori | 
+| -------------------------- |
+| ./cypress/e2e/pruebasApriori|
+
+--------
