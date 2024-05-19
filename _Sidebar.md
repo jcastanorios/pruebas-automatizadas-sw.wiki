@@ -13,6 +13,10 @@
 * [Editar página para un blog](Editar-página-para-un-blog) -->
 
 -----------
+#### Semana 7
+* [Entrega Semana 7](Entrega-Semana-7)
+
+-----------
 #### Pros y contras herramientas de Pruebas de Regresión Visual
 * [Video Semana 6](video-semana-6)
 * [ResembleJS](ResembleJS)
