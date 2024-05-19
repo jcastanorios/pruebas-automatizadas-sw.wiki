@@ -48,13 +48,21 @@ Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando
 | 92     |Crear un nuevo post con titulo largo, Modificar el nombre del usuario y verificar el cambio - Aleatorio|
 | 97     |Crear un nuevo page, Modificar el nombre del usuario con nombre corto y verificar el cambio -Aleatorio|
 | 98     |Crear un nuevo page, Modificar el nombre del usuario con nombre largo y verificar el cambio -Aleatorio|
+|101     |Crear un nuevo page, Modificar el nombre del usuario con nombre corto y verificar el cambio -Apiori|
+|102     |Crear un nuevo page, Modificar el nombre del usuario con nombre largo y verificar el cambio -Apiori|
 |103     |Crear un nuevo post con titulo corto, Verificar que este en la lista de borrador- Aleatorio|
 |104     |Crear un nuevo post con titulo largo, Verificar que este en la lista de borrador- Aleatorio|
+|107     |Crear un nuevo post titulo corto, Verificar que este en la lista de borrador- APiori|
+|108     |Crear un nuevo post titulo largo, Verificar que este en la lista de borrador- APiori|
 |109     |Crear un nuevo page con nombre corto, Verificar que este en la lista de borrador- Aleatorio|
 |110     |Crear un nuevo page con nombre largo, Verificar que este en la lista de borrador- Aleatorio|
 |110     |Crear un nuevo page con nombre largo, Verificar que este en la lista de borrador- Aleatorio|
+|113     |Crear un nuevo page con nombre corto, Verificar que este en la lista de borrador- Apiori|
+|114     |Crear un nuevo page con nombre largo, Verificar que este en la lista de borrador- Apiori|
 |115     |Crear un nuevo tag corto, Crear un nuevo page y asignarle el tag creado Aleatorio|
 |116     |Crear un nuevo tag con numero, Crear un nuevo page y asignarle el tag creado Aleatorio|
+|119     |Crear un nuevo tag corto, Crear un nuevo page y asignarle el tag creado -APiori|
+|120     |Crear un nuevo tag con numeros, Crear un nuevo page y asignarle el tag creado -APiori|
 
 
 Los issues encontrados durante la ejecución de las pruebas se encuentran en la pestaña de issues dentro del repositorio. [Issues](https://github.com/jcastanorios/pruebas-automatizadas-sw/issues)
