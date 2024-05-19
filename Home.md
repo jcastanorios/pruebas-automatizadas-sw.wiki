@@ -7,7 +7,12 @@
 |Danna Coral                       |d.corall@uniandes.edu.co|
 |Wilder López                      |w.lopezm@uniandes.edu.co|
 
+----------------------
+## Entrega Semana 7
+El informe correspondiente a la semana 7 se detalla en el siguiente enlace:
+[Entrega Semana 7](Entrega-Semana-7)
 
+-----------------------
 ## Render GHOST
 |Versión|Render Ghost                            |
 |----|----------------------------------|
