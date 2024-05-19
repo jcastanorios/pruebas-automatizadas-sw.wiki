@@ -1,6 +1,6 @@
 ## Llegó la hora
 -------
-Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando tres estrategias distintas de generación de datos: pool de datos aleatorio, pseudoaleatorio y apriori. A continuación se detallan los escenarios implementados en cada caso:
+Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando tres estrategias distintas de generación de datos: pool de datos aleatorio, pseudoaleatorio y apriori. A continuación se detallan los escenarios implementados en cada uno de los 3 caso:
 
 | Número | Escenario                                    |
 |--------|----------------------------------------------|
@@ -85,3 +85,19 @@ El desarrollo de cada una de las 40 pruebas se puede encontrar en el repositorio
 | ./cypress/e2e/pruebasApriori|
 
 --------
+## Instrucciones para ejecución de pruebas:
+
+1. Clonar el repositorio.
+2. Dirígete a la raíz del repositorio "pruebas-automatizadas-sw".
+3. Abre una consola en esa ubicación.
+4. En el archivo "package.json" ya están habilitadas todas las dependencias, simplemente ejecuta `npm install`.
+5. Ingresa a la carpeta "cypress".
+6. Una vez dentro de la carpeta "cypress", ejecuta el comando "cypress open" en la consola.
+7. Cuando se abra la aplicación de Cypress, haz clic en "+Add Project".
+8. Selecciona la carpeta "pruebas-automatizadas-sw" para cargar la configuración E2E.
+9. Dentro de la carpeta "E2E" encontrarás dos subcarpetas: "Semanas Anteriores" y "Semana 7".
+10. En "Semanas Anteriores" están las pruebas implementadas en semanas pasadas, incluyendo versiones anteriores de Ghost. En "Semana 7" encontrarás la entrega de esta semana.
+11. Dentro de "Semana 7" están las pruebas para cada estrategia de generación de datos: Apriori, aleatoria y pseudo-aleatoria.
+12. Para ejecutar las pruebas, simplemente ingresa a cada una de esas carpetas desde la herramienta de Cypress y ejecuta cada prueba individualmente.
+
+Nota no se versionan: la carpeta node_modules, las dependencias existen en el package.json y solo basta con ejecutar el comando npm install.
