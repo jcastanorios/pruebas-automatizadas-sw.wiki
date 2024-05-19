@@ -1,4 +1,4 @@
-## Entrega Semana 7
+## Llegó la hora
 -------
 Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando tres estrategias distintas de generación de datos: pool de datos aleatorio, pseudoaleatorio y apriori. A continuación se detallan los escenarios implementados en cada caso:
 
