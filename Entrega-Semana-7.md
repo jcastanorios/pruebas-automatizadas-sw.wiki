@@ -34,47 +34,16 @@ Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando
 | 28     |Editar un post y actualizarlo con título alfanúmerico y una descripción. |
 | 29     |Editar un post y actualizaron con título con un email y una descripción.|
 | 30     |Editar un post y actualizarlo con título con una url y una descripción. |
-| 31     |                                                |
-| 32     |                                                |
-| 33     |                                                |
-| 34     |                                                |
-| 35     |                                                |
-| 36     |                                                |
-| 37     |                                                |
-| 38     |                                                |
-| 39     |                                                |
-| 40     |                                                |
-| 91     |Crear un nuevo post, Modificar el nombre del usuario  con un nombre corto y verificar el cambio -Aleatorio|
-| 92     |Crear un nuevo post, Modificar el nombre del usuario con nombre largo y verificar el cambio - Aleatorio|
-| 93     |Crear un nuevo post, Modificar el nombre del usuario con nombre largo y verificar el cambio -PSeduoaAletorio|
-| 94     |Crear un nuevo post, Modificar el nombre del usuario con un nombre largo y verificar el cambio -PSeduoAleatorio|
-| 95     |Crear un nuevo post, Modificar el nombre del usuario con nombre corto y verificar el cambio -Apiori|
-| 96     |Crear un nuevo post, Modificar el nombre del usuario con nombre largo y verificar el cambio -Apiori
-| 97     |Crear un nuevo page, Modificar el nombre del usuario con nombre corto y verificar el cambio -Aleatorio|
-| 98     |Crear un nuevo page, Modificar el nombre del usuario con nombre largo y verificar el cambio -Aleatorio|
-| 99     |Crear un nuevo post, Modificar el nombre del usuario con nombre corto y verificar el cambio -PSeudoAleatorio|
-|100     |Crear un nuevo post, Modificar el nombre del usuario con nombre corto y verificar el cambio -Pseudoaleatorio|
-|101     |Crear un nuevo page, Modificar el nombre del usuario con nombre corto y verificar el cambio -Apiori|
-|102     |Crear un nuevo page, Modificar el nombre del usuario con nombre largo y verificar el cambio -Apiori|
-|103     |Crear un nuevo post con titulo corto, Verificar que este en la lista de borrador- Aleatorio|
-|104     |Crear un nuevo post con titulo largo, Verificar que este en la lista de borrador- Aleatorio|
-|105     |Crear un nuevo post con titulo corto, Verificar que este en la lista de borrador- Pseudoaleatorio|
-|106     |Crear un nuevo post con titulo largo, Verificar que este en la lista de borrador- Pseudoaleatorio|
-|107     |Crear un nuevo post titulo corto, Verificar que este en la lista de borrador- APiori|
-|108     |Crear un nuevo post titulo largo, Verificar que este en la lista de borrador- APiori|
-|109     |Crear un nuevo page con nombre corto, Verificar que este en la lista de borrador- Aleatorio|
-|110     |Crear un nuevo page con nombre largo, Verificar que este en la lista de borrador- Aleatorio|
-|111     |Crear un nuevo page con titulo corto, Verificar que este en la lista de borrador- Pseudoaleatorio|
-|112     |Crear un nuevo page con titulo largo, Verificar que este en la lista de borrador- Pseudoaleatorio|
-|113     |Crear un nuevo page con nombre corto, Verificar que este en la lista de borrador- Apiori|
-|114     |Crear un nuevo page con nombre largo, Verificar que este en la lista de borrador- Apiori|
-|115     |Crear un nuevo tag corto, Crear un nuevo page y asignarle el tag creado Aleatorio|
-|116     |Crear un nuevo tag con numero, Crear un nuevo page y asignarle el tag creado Aleatorio|
-|117     |Crear un nuevo tag con nombre corto, Crear un nuevo page y asignarle el tag creado -Pseudoaleatorio|
-|118     |Crear un nuevo tag con nombre largo, Crear un nuevo page y asignarle el tag creado -Pseudoaleatorio|
-|119     |Crear un nuevo tag corto, Crear un nuevo page y asignarle el tag creado -APiori|
-|120     |Crear un nuevo tag con números, Crear un nuevo page y asignarle el tag creado -APiori|
-
+| 31     |Crear un nuevo post, Modificar el nombre del usuario  con un nombre corto y verificar el cambio|
+| 32     |Crear un nuevo post, Modificar el nombre del usuario con nombre largo y verificar el cambio|
+| 33     |Crear un nuevo page, Modificar el nombre del usuario con nombre corto y verificar el cambio|
+| 34     |Crear un nuevo page, Modificar el nombre del usuario con nombre largo y verificar el cambio|
+| 35     |Crear un nuevo post con titulo corto, Verificar que este en la lista de borrador|
+| 36     |Crear un nuevo post con titulo largo, Verificar que este en la lista de borrador|
+| 37     |Crear un nuevo page con nombre corto, Verificar que este en la lista de borrador|
+| 38     |Crear un nuevo page con nombre largo, Verificar que este en la lista de borrador|
+| 39     |Crear un nuevo tag corto, Crear un nuevo page y asignarle el tag creado|
+| 40     |Crear un nuevo tag con numero, Crear un nuevo page y asignarle el tag creado|
 
 Los issues encontrados durante la ejecución de las pruebas se encuentran en la pestaña de issues dentro del repositorio. [Issues](https://github.com/jcastanorios/pruebas-automatizadas-sw/issues)
 
