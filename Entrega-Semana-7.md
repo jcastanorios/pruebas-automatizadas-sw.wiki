@@ -14,16 +14,16 @@ Para la entrega de la semana 7, se realizaron un total de 120 pruebas utilizando
 | 8      |Programar la publicación de una página con título email y una descripción. |
 | 9      |Hacer login de la aplicación y en el campo de email escribir caracteres especiales. |
 | 10     |Hacer login de la aplicaicón y en el campo de password escribir caracteres especiales. |
-| 11     |                                                |
-| 12     |                                                |
-| 13     |                                                |
-| 14     |                                                |
-| 15     |                                                |
-| 16     |                                                |
-| 17     |                                                |
-| 18     |                                                |
-| 19     |                                                |
-| 20     |                                                |
+| 11     |Crear un tag con nombre, descripcion y slug. |
+| 12     |Crear un tag con nombre de 190 caracteres, slug de 190 caracteres y descripción de 490 caracteres. |
+| 13     |Crear un tag con nombre de 195 caracteres, slug de 190 caracteres y descripción de 490 caracteres. |
+| 14     |Crear un tag con nombre de 190 caracteres, slug de 195 caracteres y descripción de 490 caracteres. |
+| 15     |Crear un tag con nombre de 190 caracteres, slug de 195 caracteres y descripción de 510 caracteres. |
+| 16     |Crear un tag con nombre de números, slug de 190 caracteres y descripción de 490 caracteres. |
+| 17     |Crear un tag con nombre con caracter especial, slug de 190 caracteres y descripción de 490 caracteres. |
+| 18     |Crear un tag con nombre descripción  y slug con caracteres especiales. |
+| 19     |Crear un tag con nombre que contenga una fecha, slug de 190 caracteres y descripción de 490 caracteres. |
+| 20     |Crear un tag con nombre que contenga un email, slug de 190 caracteres y descripción de 490 caracteres . |                                               
 | 21     |Publicar un post con titulo extenso, descripción y una imagen. |
 | 22     |Publicar un post con título el nombre de un archivo.  |
 | 23     |Publicar un post con titulo breve, descripción y una imagen. |
