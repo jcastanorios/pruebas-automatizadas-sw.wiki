@@ -11,6 +11,9 @@
 * [Crear página y su actualización en draft](Crear-pagina-draft-para-blog-y-verificar-su-actualización)
 * [Realizar login de la aplicación](Realizar-login-de-la-aplicación)
 * [Editar página para un blog](Editar-página-para-un-blog) -->
+-----------
+#### Semana 8
+* [Retrospectiva](Retrospectiva)
 
 -----------
 #### Semana 7
